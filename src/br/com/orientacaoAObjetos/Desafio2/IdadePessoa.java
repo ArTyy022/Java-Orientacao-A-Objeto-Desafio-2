@@ -19,4 +19,13 @@ public class IdadePessoa {
     public void setNome(String nome) {
         this.nome = nome;
     }
+
+    public void verificarIdade(){
+        if(idade >= 18){
+            System.out.println("O aluno " +nome+ " é maior de idade ");
+
+        } else {
+            System.out.println("O aluno " +nome+ " não é maior de idade");
+        }
+    }
 }

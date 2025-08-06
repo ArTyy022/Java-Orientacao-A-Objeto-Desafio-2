@@ -5,5 +5,7 @@ public class IdadePessoaPrincipal {
         IdadePessoa idadePessoa = new IdadePessoa();
         idadePessoa.setNome("Arthur");
         idadePessoa.setIdade(18);
+
+        idadePessoa.verificarIdade();
     }
 }
