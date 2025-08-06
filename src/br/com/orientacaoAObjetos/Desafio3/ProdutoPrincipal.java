@@ -5,9 +5,9 @@ public class ProdutoPrincipal {
         Produto produto= new Produto();
         produto.setNome("Mesa");
         produto.setPreco(300);
-        produto.setPorcentagemDesconto(1);
 
-        produto.aplicarDesconto();
+
+      produto.aplicarDesconto(10);
     }
 
 }
