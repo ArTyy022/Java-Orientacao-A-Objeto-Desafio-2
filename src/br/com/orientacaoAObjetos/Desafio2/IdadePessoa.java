@@ -22,10 +22,10 @@ public class IdadePessoa {
 
     public void verificarIdade(){
         if(idade >= 18){
-            System.out.println("O aluno " +nome+ " é maior de idade ");
+            System.out.println( nome+ " é maior de idade ");
 
         } else {
-            System.out.println("O aluno " +nome+ " não é maior de idade");
+            System.out.println( nome+ " não é maior de idade");
         }
     }
 }
